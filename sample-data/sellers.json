@@ -1,1 +1,32 @@
-[{"_id":{"$oid":"6b18d60385869c4f485397b3"},"sellerName":"John Smith","businessName":"TechZone Electronics","email":"john@example.com","phoneNumber":"4165550101","businessAddress":"100 Progress Avenue, Toronto","registrationDate":{"$date":"2026-12-08T05:00:00Z"},"status":"Active","_class":"com.marketplace.Seller"},{"_id":{"$oid":"6b18e08685869c4f485397ba"},"sellerName":"Alex","businessName":"Campus Tech","email":"seller@example.com","phoneNumber":"4165550100","businessAddress":"Toronto","registrationDate":{"$date":"2026-12-08T05:00:00Z"},"status":"Active","_class":"com.marketplace.Seller"}]
+[
+    {
+        "_id": {
+            "$oid": "6b18d60385869c4f485397b3"
+        },
+        "sellerName": "John Smith",
+        "businessName": "TechZone Electronics",
+        "email": "john@example.com",
+        "phoneNumber": "4165550101",
+        "businessAddress": "100 Progress Avenue, Toronto",
+        "registrationDate": {
+            "$date": "2026-12-08T05:00:00Z"
+        },
+        "status": "Active",
+        "_class": "com.marketplace.Seller"
+    },
+    {
+        "_id": {
+            "$oid": "6b18e08685869c4f485397ba"
+        },
+        "sellerName": "Alex",
+        "businessName": "Campus Tech",
+        "email": "seller@example.com",
+        "phoneNumber": "4165550100",
+        "businessAddress": "Toronto",
+        "registrationDate": {
+            "$date": "2026-12-08T05:00:00Z"
+        },
+        "status": "Active",
+        "_class": "com.marketplace.Seller"
+    }
+]

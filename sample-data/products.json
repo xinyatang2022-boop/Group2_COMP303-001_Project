@@ -1,1 +1,48 @@
-[{"_id":{"$oid":"6b18d65285869c4f485397b4"},"productName":"Wireless Mouse","description":"Wireless Bluetooth Mouse","category":"Electronics","price":{"$numberDecimal":"29.99"},"quantity":48,"imageUrl":"","sellerId":"6b18d60385869c4f485397b3","status":"Available","_class":"com.marketplace.Product"},{"_id":{"$oid":"6b18d66985869c4f485397b5"},"productName":"Mechanical Keyboard","description":"RGB Mechanical Gaming Keyboard","category":"Electronics","price":{"$numberDecimal":"89.99"},"quantity":2,"sellerId":"6b18d60385869c4f485397b3","status":"Available","_class":"com.marketplace.Product"},{"_id":{"$oid":"6b18e08785869c4f485397bb"},"productName":"Keyboard","description":"USB keyboard","category":"Electronics","price":{"$numberDecimal":"25.5"},"quantity":8,"sellerId":"6b18e08685869c4f485397ba","status":"Available","_class":"com.marketplace.Product"}]
+[
+    {
+        "_id": {
+            "$oid": "6b18d65285869c4f485397b4"
+        },
+        "productName": "Wireless Mouse",
+        "description": "Wireless Bluetooth Mouse",
+        "category": "Electronics",
+        "price": {
+            "$numberDecimal": "29.99"
+        },
+        "quantity": 48,
+        "imageUrl": "",
+        "sellerId": "6b18d60385869c4f485397b3",
+        "status": "Available",
+        "_class": "com.marketplace.Product"
+    },
+    {
+        "_id": {
+            "$oid": "6b18d66985869c4f485397b5"
+        },
+        "productName": "Mechanical Keyboard",
+        "description": "RGB Mechanical Gaming Keyboard",
+        "category": "Electronics",
+        "price": {
+            "$numberDecimal": "89.99"
+        },
+        "quantity": 2,
+        "sellerId": "6b18d60385869c4f485397b3",
+        "status": "Available",
+        "_class": "com.marketplace.Product"
+    },
+    {
+        "_id": {
+            "$oid": "6b18e08785869c4f485397bb"
+        },
+        "productName": "Keyboard",
+        "description": "USB keyboard",
+        "category": "Electronics",
+        "price": {
+            "$numberDecimal": "25.5"
+        },
+        "quantity": 8,
+        "sellerId": "6b18e08685869c4f485397ba",
+        "status": "Available",
+        "_class": "com.marketplace.Product"
+    }
+]

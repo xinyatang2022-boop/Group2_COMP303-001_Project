@@ -1,1 +1,28 @@
-[{"_id":{"$oid":"6b18d6ad85869c4f485397b6"},"firstName":"Emily","lastName":"Johnson","email":"emily@example.com","phoneNumber":"4165550102","shippingAddress":"200 Progress Avenue","city":"Toronto","country":"Canada","_class":"com.marketplace.Customer"},{"_id":{"$oid":"6b18e08785869c4f485397bc"},"firstName":"Jamie","lastName":"Lee","email":"customer@example.com","phoneNumber":"4165550110","shippingAddress":"Toronto","city":"Toronto","country":"Canada","_class":"com.marketplace.Customer"}]
+[
+    {
+        "_id": {
+            "$oid": "6b18d6ad85869c4f485397b6"
+        },
+        "firstName": "Emily",
+        "lastName": "Johnson",
+        "email": "emily@example.com",
+        "phoneNumber": "4165550102",
+        "shippingAddress": "200 Progress Avenue",
+        "city": "Toronto",
+        "country": "Canada",
+        "_class": "com.marketplace.Customer"
+    },
+    {
+        "_id": {
+            "$oid": "6b18e08785869c4f485397bc"
+        },
+        "firstName": "Jamie",
+        "lastName": "Lee",
+        "email": "customer@example.com",
+        "phoneNumber": "4165550110",
+        "shippingAddress": "Toronto",
+        "city": "Toronto",
+        "country": "Canada",
+        "_class": "com.marketplace.Customer"
+    }
+]
