@@ -1,0 +1,18 @@
+# COMP303-001 | Student name(s): TODO | Student number(s): TODO | Submission date: TODO
+server:
+  address: 127.0.0.1
+  port: 8081
+  error:
+    include-message: always
+spring:
+  application:
+    name: marketplace-service
+eureka:
+  client:
+    service-url:
+      defaultZone: ${EUREKA_URL:http://localhost:8761/eureka/}
+  instance:
+    hostname: localhost
+    prefer-ip-address: false
+marketplace:
+  mongo-uri: ${MONGO_URI:mongodb://localhost:27017/marketplace?replicaSet=rs0}

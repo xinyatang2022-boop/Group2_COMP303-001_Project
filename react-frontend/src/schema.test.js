@@ -1,0 +1,2 @@
+// COMP303-001 | Student name(s): TODO | Student number(s): TODO | Submission date: TODO
+import {test} from 'node:test';import assert from 'node:assert/strict';import {total} from './schema.js';test('order total',()=>assert.equal(total([{productId:'a',quantity:3}],[{id:'a',price:12.5}]),37.5));
