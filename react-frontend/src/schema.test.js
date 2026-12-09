@@ -1,2 +1,2 @@
-// COMP303-001 | Student name(s): TODO | Student number(s): TODO | Submission date: TODO
+// COMP303-001 | Student name(s): Mikias Gifiom, Troy Simpson, Xinya Tang, Reinaldo Pang Wei Zhu | Submission date: 2026-12-09
 import {test} from 'node:test';import assert from 'node:assert/strict';import {total} from './schema.js';test('order total',()=>assert.equal(total([{productId:'a',quantity:3}],[{id:'a',price:12.5}]),37.5));

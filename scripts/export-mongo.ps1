@@ -1,4 +1,4 @@
-# COMP303-001 | Student name(s): TODO | Student number(s): TODO | Submission date: TODO
+# COMP303-001 | Student name(s): Mikias Gifiom, Troy Simpson, Xinya Tang, Reinaldo Pang Wei Zhu | Submission date: 2026-12-09
 $ErrorActionPreference = "Stop"
 New-Item -ItemType Directory -Force sample-data | Out-Null
 foreach ($collection in @("sellers", "products", "customers", "orders")) {

@@ -1,4 +1,4 @@
-# COMP303-001 | Student name(s), number(s), submission date: TODO
+# COMP303-001 | Student name(s): Mikias Gifiom, Troy Simpson, Xinya Tang, Reinaldo Pang Wei Zhu | Submission date: 2026-12-09
 """Run against the gateway after all servers register. Leaves sample records for demonstration."""
 import urllib.request, urllib.error, json, base64, os, uuid
 BASE=os.getenv('GATEWAY_URL','http://localhost:8082/api/')

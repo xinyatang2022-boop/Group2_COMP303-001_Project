@@ -1,2 +1,70 @@
-<!-- COMP303-001 | Student name(s): TODO | Student number(s): TODO | Submission date: TODO -->
-<!doctype html><html xmlns:th="http://www.thymeleaf.org"><head><title>Marketplace administration</title><link rel="stylesheet" href="/style.css"></head><body><header><h1>Marketplace | Thymeleaf administration</h1><a style="color:white" href="/logout">Sign out</a></header><nav><a th:each="r:${ {'sellers','products','customers','orders'} }" th:href="@{/manage/{r}(r=${r})}" th:text="${r}" style="color:white"></a></nav><main th:attr="data-resource=${resource}"><h2 th:text="${resource}"></h2><p>Server-rendered records: <span th:text="${#lists.size(records)}"></span></p><div id="server-records" class="table"><table><thead><tr><th>ID</th><th>Record</th><th>Actions</th></tr></thead><tbody><tr th:each="record:${records}"><td th:text="${record.id}"></td><td th:switch="${resource}"><span th:case="'sellers'" th:text="${record.businessName}"></span><span th:case="'products'" th:text="${record.productName}"></span><span th:case="'customers'" th:text="${record.firstName + ' ' + record.lastName}"></span><span th:case="'orders'" th:text="${record.status}"></span></td><td><button type="button" class="view" th:attr="data-id=${record.id}">View</button></td></tr></tbody></table></div><p id="message" role="status"></p><section id="filters"></section><div id="results" class="table"></div><form id="editor"><h2>Manage record</h2><div id="fields"></div><button>Save</button><button type="button" id="reset">Reset</button></form><pre id="details"></pre></main><script src="/manage.js"></script></body></html>
+<!-- COMP303-001 | Student name(s): Mikias Gifiom, Troy Simpson, Xinya Tang, Reinaldo Pang Wei Zhu | Submission date: 2026-12-09 -->
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Marketplace administration</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="brand"><span class="logo">M</span>
+            <div><small>COMP303 · THYMELEAF</small>
+                <h1>Marketplace administration</h1>
+            </div>
+        </div><a class="signout" href="/logout">Sign out</a>
+    </header>
+    <nav><a th:each="r:${ {'sellers','products','customers','orders'} }" th:href="@{/manage/{r}(r=${r})}" th:text="${r}"
+            th:classappend="${r == resource ? 'active' : ''}"></a></nav>
+    <main th:attr="data-resource=${resource}">
+        <div class="heading">
+            <div><small>SERVER-SIDE ADMINISTRATION</small>
+                <h2 th:text="${resource + ' dashboard'}"></h2>
+                <p>Server-rendered records: <span th:text="${#lists.size(records)}"></span></p>
+            </div>
+        </div>
+        <div id="stats" class="stats"></div>
+        <p id="stock" class="stock" hidden></p>
+        <p id="message" role="status" hidden></p>
+        <section id="filters" hidden></section>
+        <section class="panel">
+            <h3>Records</h3>
+            <div id="server-records" class="table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Record</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr th:each="record:${records}">
+                            <td th:text="${record.id}"></td>
+                            <td th:switch="${resource}"><span th:case="'sellers'"
+                                    th:text="${record.businessName}"></span><span th:case="'products'"
+                                    th:text="${record.productName}"></span><span th:case="'customers'"
+                                    th:text="${record.firstName + ' ' + record.lastName}"></span><span
+                                    th:case="'orders'" th:text="${record.status}"></span></td>
+                            <td><button type="button" class="view" th:attr="data-id=${record.id}">View</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div id="results" class="table" hidden></div>
+        </section>
+        <section id="details" hidden></section>
+        <form id="editor" hidden>
+            <h3 id="editor-title">Manage record</h3>
+            <div id="fields"></div>
+            <div class="form-actions"><button type="submit">Save</button><button type="button" id="reset"
+                    class="secondary">Reset</button></div>
+        </form>
+    </main>
+    <script src="/manage.js"></script>
+</body>
+
+</html>
